@@ -1,0 +1,5 @@
+name: OneBlink Forms
+type: module
+description: Embed a OneBlink form using a configurable Drupal block.
+core_version_requirement: ^10 || ^11
+package: Custom

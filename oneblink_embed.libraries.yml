@@ -1,0 +1,28 @@
+oneblink:
+  js:
+    https://oneblink-forms.cdn.oneblink.io/1.x.x.js:
+      type: external
+      minified: true
+
+    js/oneblink-render.js: {}
+
+  css:
+    theme:
+      https://fonts.googleapis.com/icon?family=Material+Icons:
+        type: external
+
+  dependencies:
+    - core/drupal
+    - core/drupalSettings
+    - core/once
+
+oneblink_nsw_design:
+  css:
+    theme:
+      css/oneblink-nsw-scoped.css: {}
+
+
+admin:
+  css:
+    theme:
+      css/oneblink-admin.css: {}

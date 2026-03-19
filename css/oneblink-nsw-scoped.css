@@ -1,0 +1,932 @@
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/icon?family=Material+Icons");
+/*
+  OneBlink → NSW Government Design System theme
+  Includes:
+  Typography
+  Links
+  Blockquote
+  Lists
+  In-page alerts
+  Text fields + textareas
+  Input groups
+  Predictive list
+  Select
+  Checkbox
+  Radio buttons
+  Back / Next / Cancel / Submit buttons
+*/
+.oneblink-embed--nsw {--nsw-brand-dark: #002664;
+  --nsw-brand-light: #CBEDFD;
+  --nsw-brand-supplementary: #146CFD;
+  --nsw-brand-accent: #D7153A;
+  --nsw-brand-accent-light: #FFE6EA;
+
+  --nsw-black: #000000;
+  --nsw-grey-01: #22272B;
+  --nsw-grey-02: #495054;
+  --nsw-grey-03: #CDD3D6;
+  --nsw-grey-04: #EBEBEB;
+  --nsw-off-white: #F2F2F2;
+  --nsw-white: #FFFFFF;
+
+  --nsw-text-dark: #22272B;
+  --nsw-text-light: #FFFFFF;
+
+  --nsw-link: #002664;
+  --nsw-visited: #551A8B;
+  --nsw-hover: rgba(0, 38, 100, 0.1);
+  --nsw-active: rgba(0, 38, 100, 0.2);
+
+  --nsw-focus: #0086B3;
+  --nsw-focus-outline: 3px solid rgba(0, 134, 179, 0.35);
+
+  --nsw-success: #008A07;
+  --nsw-warning: #C95000;
+  --nsw-error: #B81237;
+
+  --nsw-status-info: #2E5299;
+  --nsw-status-info-bg: #EAEDF4;
+  --nsw-status-success: #008A07;
+  --nsw-status-success-bg: #E5F6E6;
+  --nsw-status-warning: #C95000;
+  --nsw-status-warning-bg: #FBEEE5;
+  --nsw-status-error: #B81237;
+  --nsw-status-error-bg: #F7E7EB;
+
+  --nsw-radius: 0.25rem;
+  --nsw-border-width: 1px;
+  --nsw-input-height: 3rem;
+  --nsw-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+  --nsw-shadow-none: none;
+  --nsw-disabled: #7d8fb3;}
+/* =========================================================
+   Base
+   ========================================================= */
+.oneblink-embed--nsw {font-family: "Public Sans", Arial, sans-serif;
+  color: var(--nsw-text-dark);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;}
+.oneblink-embed--nsw *, .oneblink-embed--nsw *::before, .oneblink-embed--nsw *::after {box-sizing: border-box;}
+/* =========================================================
+   Links
+   ========================================================= */
+.oneblink-embed--nsw a, .oneblink-embed--nsw .nsw-link {color: var(--nsw-link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;}
+.oneblink-embed--nsw a:visited, .oneblink-embed--nsw .nsw-link:visited {color: var(--nsw-visited);}
+.oneblink-embed--nsw a:hover, .oneblink-embed--nsw .nsw-link:hover {background-color: var(--nsw-hover);}
+.oneblink-embed--nsw a:focus, .oneblink-embed--nsw .nsw-link:focus {outline: 3px solid var(--nsw-focus);
+  outline-offset: 3px;}
+.oneblink-embed--nsw a:active, .oneblink-embed--nsw .nsw-link:active {background-color: var(--nsw-active);}
+/* NSW icon link */
+.oneblink-embed--nsw .nsw-link.nsw-link--icon {display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-weight: 700;
+  text-decoration: underline;}
+.oneblink-embed--nsw .nsw-link.nsw-link--icon .material-icons, .oneblink-embed--nsw .nsw-link.nsw-link--icon .nsw-material-icons {flex: 0 0 auto;
+  font-size: 1.25rem;
+  line-height: 1;
+  vertical-align: middle;}
+.oneblink-embed--nsw .nsw-link.nsw-link--icon span:last-child {display: inline;}
+/* =========================================================
+   NSW Typography
+   ========================================================= */
+.oneblink-embed--nsw p, .oneblink-embed--nsw .content p, .oneblink-embed--nsw .ob-quill-content p, .oneblink-embed--nsw .ob-information__content p {font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw p, .oneblink-embed--nsw .content p, .oneblink-embed--nsw .ob-quill-content p, .oneblink-embed--nsw .ob-information__content p {margin: 1rem 0 0 0;}
+.oneblink-embed--nsw p:first-child, .oneblink-embed--nsw .content p:first-child, .oneblink-embed--nsw .ob-quill-content p:first-child, .oneblink-embed--nsw .ob-information__content p:first-child {margin-top: 0;}
+/* H1 */
+.oneblink-embed--nsw .nsw-h1, .oneblink-embed--nsw .nsw-h1 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h1 .ob-heading__text, .oneblink-embed--nsw h1.nsw-h1 {margin: 2rem 0 1rem 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 2.25rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+/* H2 */
+.oneblink-embed--nsw .nsw-h2, .oneblink-embed--nsw .nsw-h2 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h2 .ob-heading__text, .oneblink-embed--nsw h2.nsw-h2 {margin: 2rem 0 1rem 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1.75rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+/* H3 */
+.oneblink-embed--nsw .nsw-h3, .oneblink-embed--nsw .nsw-h3 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h3 .ob-heading__text, .oneblink-embed--nsw h3.nsw-h3 {margin: 2rem 0 1rem 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+/* H4 */
+.oneblink-embed--nsw .nsw-h4, .oneblink-embed--nsw .nsw-h4 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h4 .ob-heading__text, .oneblink-embed--nsw h4.nsw-h4 {margin: 2rem 0 1rem 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.33;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+/* H5 */
+.oneblink-embed--nsw .nsw-h5, .oneblink-embed--nsw .nsw-h5 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h5 .ob-heading__text, .oneblink-embed--nsw h5.nsw-h5 {margin: 2rem 0 1rem 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+/* Intro text */
+.oneblink-embed--nsw .nsw-intro, .oneblink-embed--nsw .nsw-intro p, .oneblink-embed--nsw .ob-element.nsw-intro, .oneblink-embed--nsw .ob-element.nsw-intro p {font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.33;
+  font-weight: 400;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .nsw-intro, .oneblink-embed--nsw .ob-element.nsw-intro {margin-top: 1rem;}
+.oneblink-embed--nsw .nsw-intro p, .oneblink-embed--nsw .ob-element.nsw-intro p {margin-top: 0;}
+/* Small text */
+.oneblink-embed--nsw .nsw-small, .oneblink-embed--nsw .nsw-small p, .oneblink-embed--nsw .ob-element.nsw-small, .oneblink-embed--nsw .ob-element.nsw-small p {font-family: "Public Sans", Arial, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  font-weight: 400;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .nsw-small, .oneblink-embed--nsw .ob-element.nsw-small {margin-top: 1rem;}
+.oneblink-embed--nsw .nsw-small p, .oneblink-embed--nsw .ob-element.nsw-small p {margin-top: 0;}
+@media (min-width: 48rem) {
+  .oneblink-embed--nsw .nsw-h1, .oneblink-embed--nsw .nsw-h1 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h1 .ob-heading__text, .oneblink-embed--nsw h1.nsw-h1 {font-size: 3rem;
+    line-height: 1.25;}
+  .oneblink-embed--nsw .nsw-h2, .oneblink-embed--nsw .nsw-h2 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h2 .ob-heading__text, .oneblink-embed--nsw h2.nsw-h2 {font-size: 2rem;
+    line-height: 1.25;}
+  .oneblink-embed--nsw .nsw-h3, .oneblink-embed--nsw .nsw-h3 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h3 .ob-heading__text, .oneblink-embed--nsw h3.nsw-h3 {font-size: 1.5rem;
+    line-height: 1.33;}
+  .oneblink-embed--nsw .nsw-h4, .oneblink-embed--nsw .nsw-h4 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h4 .ob-heading__text, .oneblink-embed--nsw h4.nsw-h4 {font-size: 1.25rem;
+    line-height: 1.4;}
+  .oneblink-embed--nsw .nsw-h5, .oneblink-embed--nsw .nsw-h5 .ob-heading__text, .oneblink-embed--nsw .ob-element.nsw-h5 .ob-heading__text, .oneblink-embed--nsw h5.nsw-h5 {font-size: 1rem;
+    line-height: 1.5;}
+  .oneblink-embed--nsw .nsw-intro, .oneblink-embed--nsw .nsw-intro p, .oneblink-embed--nsw .ob-element.nsw-intro, .oneblink-embed--nsw .ob-element.nsw-intro p {font-size: 1.25rem;
+    line-height: 1.4;}
+  .oneblink-embed--nsw .nsw-small, .oneblink-embed--nsw .nsw-small p, .oneblink-embed--nsw .ob-element.nsw-small, .oneblink-embed--nsw .ob-element.nsw-small p {font-size: 0.875rem;
+    line-height: 1.35;}
+}
+.oneblink-embed--nsw .ob-element.nsw-intro:first-child, .oneblink-embed--nsw .ob-element.nsw-small:first-child {margin-top: 0;}
+/* =========================================================
+   Blockquote
+   ========================================================= */
+.oneblink-embed--nsw .ob-element.nsw-blockquote .ob-information__content {position: relative;
+  margin-top: 1rem;
+  padding-left: 1.5rem;}
+.oneblink-embed--nsw .ob-element.nsw-blockquote .ob-information__content::before {content: "";
+  position: absolute;
+  top: 0.125rem;
+  bottom: 0.125rem;
+  left: 0;
+  width: 2px;
+  background-color: var(--nsw-brand-accent);}
+.oneblink-embed--nsw .ob-element.nsw-blockquote p {margin-top: 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-style: normal;
+  color: var(--nsw-text-dark);}
+/* =========================================================
+   Lists
+   ========================================================= */
+.oneblink-embed--nsw .content ul, .oneblink-embed--nsw .ob-quill-content ul, .oneblink-embed--nsw .ob-information__content ul {margin: 1rem 0 0 1.5rem;
+  padding: 0;
+  list-style-type: disc;}
+.oneblink-embed--nsw .content ol, .oneblink-embed--nsw .ob-quill-content ol, .oneblink-embed--nsw .ob-information__content ol {margin: 1rem 0 0 1.5rem;
+  padding: 0;
+  list-style-type: decimal;}
+.oneblink-embed--nsw .content li, .oneblink-embed--nsw .ob-quill-content li, .oneblink-embed--nsw .ob-information__content li {margin: 0.5rem 0 0 0;
+  padding-left: 0.25rem;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .content li > ul, .oneblink-embed--nsw .content li > ol, .oneblink-embed--nsw .ob-quill-content li > ul, .oneblink-embed--nsw .ob-quill-content li > ol, .oneblink-embed--nsw .ob-information__content li > ul, .oneblink-embed--nsw .ob-information__content li > ol {margin-top: 0.5rem;}
+/* =========================================================
+   Text fields and textareas
+   ========================================================= */
+.oneblink-embed--nsw .ob-form__element .ob-label__container {margin-bottom: 0.25rem;}
+.oneblink-embed--nsw .ob-form__element .ob-label {display: inline-block;
+  margin: 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .ob-form__element .ob-hint-text__container {margin-bottom: 0.25rem;}
+.oneblink-embed--nsw .ob-form__element .ob-hint-text, .oneblink-embed--nsw .ob-form__element .ob-hint-text p {margin-top: 0;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .ob-text .ob-input, .oneblink-embed--nsw .ob-textarea .ob-input, .oneblink-embed--nsw .ob-text input[type="text"].ob-input, .oneblink-embed--nsw .ob-textarea textarea.ob-input, .oneblink-embed--nsw .ob-autocomplete .ob-input, .oneblink-embed--nsw .ob-select .ob-select__single {appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  min-height: var(--nsw-input-height);
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--nsw-grey-02);
+  border-radius: var(--nsw-radius);
+  background-color: var(--nsw-white);
+  box-shadow: none;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--nsw-text-dark);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;}
+.oneblink-embed--nsw .ob-textarea textarea.ob-input {min-height: 7rem;
+  resize: vertical;}
+.oneblink-embed--nsw .ob-text .ob-input::placeholder, .oneblink-embed--nsw .ob-textarea .ob-input::placeholder, .oneblink-embed--nsw .ob-text input[type="text"].ob-input::placeholder, .oneblink-embed--nsw .ob-textarea textarea.ob-input::placeholder, .oneblink-embed--nsw .ob-autocomplete .ob-input::placeholder, .oneblink-embed--nsw .ob-select .ob-select__single::placeholder {color: var(--nsw-grey-02);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-text .ob-input:hover, .oneblink-embed--nsw .ob-textarea .ob-input:hover, .oneblink-embed--nsw .ob-text input[type="text"].ob-input:hover, .oneblink-embed--nsw .ob-textarea textarea.ob-input:hover, .oneblink-embed--nsw .ob-autocomplete .ob-input:hover, .oneblink-embed--nsw .ob-select .ob-select__single:hover {border-color: var(--nsw-black);
+  background-color: var(--nsw-white);}
+.oneblink-embed--nsw .ob-text .ob-input:focus, .oneblink-embed--nsw .ob-textarea .ob-input:focus, .oneblink-embed--nsw .ob-text input[type="text"].ob-input:focus, .oneblink-embed--nsw .ob-textarea textarea.ob-input:focus, .oneblink-embed--nsw .ob-text .ob-input:active, .oneblink-embed--nsw .ob-textarea .ob-input:active, .oneblink-embed--nsw .ob-text input[type="text"].ob-input:active, .oneblink-embed--nsw .ob-textarea textarea.ob-input:active, .oneblink-embed--nsw .ob-autocomplete .ob-input:focus, .oneblink-embed--nsw .ob-select .ob-select__single:focus, .oneblink-embed--nsw .ob-autocomplete .ob-input:active, .oneblink-embed--nsw .ob-select .ob-select__single:active {border-color: var(--nsw-black);
+  outline: 3px solid var(--nsw-focus);
+  outline-offset: 0;
+  box-shadow: none;
+  background-color: var(--nsw-white);}
+.oneblink-embed--nsw .ob-text .field, .oneblink-embed--nsw .ob-text .control, .oneblink-embed--nsw .ob-textarea .control, .oneblink-embed--nsw .ob-text .has-addons, .oneblink-embed--nsw .ob-autocomplete .field, .oneblink-embed--nsw .ob-autocomplete .control, .oneblink-embed--nsw .ob-select .field, .oneblink-embed--nsw .ob-select .control {margin: 0;}
+.oneblink-embed--nsw .ob-text .input.ob-input, .oneblink-embed--nsw .ob-textarea .input.ob-input, .oneblink-embed--nsw .ob-autocomplete .input.ob-input {box-shadow: none;}
+.oneblink-embed--nsw .ob-textarea textarea[aria-hidden="true"] {visibility: hidden !important;
+  position: absolute !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;}
+.oneblink-embed--nsw .ob-element .ob-form__element.ob-text, .oneblink-embed--nsw .ob-element .ob-form__element.ob-textarea, .oneblink-embed--nsw .ob-element .ob-form__element.ob-autocomplete, .oneblink-embed--nsw .ob-element .ob-form__element.ob-select, .oneblink-embed--nsw .ob-element .ob-form__element.ob-checkbox, .oneblink-embed--nsw .ob-element .ob-form__element.ob-radio {margin-top: 1.5rem;}
+.oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-text, .oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-textarea, .oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-autocomplete, .oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-select, .oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-checkbox, .oneblink-embed--nsw .ob-element:first-child .ob-form__element.ob-radio {margin-top: 0;}
+/* =========================================================
+   Input groups
+   ========================================================= */
+.oneblink-embed--nsw .nsw-form__input-group .field.has-addons {display: flex;
+  align-items: stretch;
+  width: 100%;}
+.oneblink-embed--nsw .nsw-form__input-group .field.has-addons > .control.is-expanded {flex: 1 1 auto;}
+.oneblink-embed--nsw .nsw-form__input-group .field.has-addons > .control:not(.is-expanded) {flex: 0 0 auto;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-input {border-top-right-radius: 0;
+  border-bottom-right-radius: 0;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-input:focus {position: relative;
+  z-index: 2;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button.button, .oneblink-embed--nsw .nsw-form__input-group .button.is-primary.ob-lookup__button {display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: var(--nsw-input-height);
+  height: var(--nsw-input-height);
+  padding: 0 1.375rem;
+  margin: 0;
+  border: 1px solid var(--nsw-grey-01);
+  border-left-width: 0;
+  border-radius: 0 var(--nsw-radius) var(--nsw-radius) 0;
+  background-color: var(--nsw-brand-dark);
+  color: var(--nsw-text-light);
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  box-shadow: none;
+  opacity: 1;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button.button[disabled], .oneblink-embed--nsw .nsw-form__input-group .button.is-primary.ob-lookup__button[disabled] {opacity: 1;
+  background-color: var(--nsw-brand-dark);
+  border-color: var(--nsw-grey-01);
+  color: var(--nsw-text-light);
+  cursor: default;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button.button:hover, .oneblink-embed--nsw .nsw-form__input-group .button.is-primary.ob-lookup__button:hover {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.15));
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button.button:active, .oneblink-embed--nsw .nsw-form__input-group .button.is-primary.ob-lookup__button:active {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.08));
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button.button:focus, .oneblink-embed--nsw .nsw-form__input-group .button.is-primary.ob-lookup__button:focus {outline: 3px solid var(--nsw-focus);
+  outline-offset: 0;
+  position: relative;
+  z-index: 3;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button .icon {display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button .material-icons, .oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button .ob-icon {display: block;
+  font-size: 2.25rem;
+  line-height: 1;
+  color: currentColor;}
+.oneblink-embed--nsw .nsw-form__input-group .ob-lookup__button > span:first-child:empty {display: none;}
+.oneblink-embed--nsw .nsw-form__input-group--no-icon .ob-lookup__button .icon {display: none;}
+.oneblink-embed--nsw .nsw-form__input-group--no-icon .ob-lookup__button {min-width: 7.125rem;}
+.oneblink-embed--nsw .nsw-form__input-group--icon .ob-lookup__button {min-width: 3.75rem;
+  width: 3.75rem;
+  padding: 0;}
+.oneblink-embed--nsw .nsw-form__input-group--icon .ob-lookup__button .is-hidden-mobile {display: none !important;}
+.oneblink-embed--nsw .nsw-form__input-group--light-icon .ob-lookup__button {min-width: 3.75rem;
+  width: 3.75rem;
+  padding: 0;
+  background-color: var(--nsw-white);
+  color: var(--nsw-brand-dark);
+  border-color: var(--nsw-grey-01);}
+.oneblink-embed--nsw .nsw-form__input-group--light-icon .ob-lookup__button[disabled] {background-color: var(--nsw-white);
+  color: var(--nsw-brand-dark);
+  border-color: var(--nsw-grey-01);}
+.oneblink-embed--nsw .nsw-form__input-group--light-icon .ob-lookup__button:hover {background-color: var(--nsw-hover);
+  background-image: none;
+  color: var(--nsw-brand-dark);}
+.oneblink-embed--nsw .nsw-form__input-group--light-icon .ob-lookup__button:active {background-color: var(--nsw-active);
+  background-image: none;
+  color: var(--nsw-brand-dark);}
+.oneblink-embed--nsw .nsw-form__input-group--light-icon .ob-lookup__button .is-hidden-mobile {display: none !important;}
+.oneblink-embed--nsw .nsw-form__input-group .control.is-expanded + .control .ob-lookup__button {margin-left: 0;}
+/* =========================================================
+   Predictive list
+   ========================================================= */
+.oneblink-embed--nsw .ob-autocomplete .dropdown {position: relative;}
+.oneblink-embed--nsw .ob-autocomplete .dropdown-menu {display: none;
+  left: 0;
+  right: 0;
+  top: calc(100% + 0.25rem);
+  padding-top: 0;
+  width: 100%;
+  z-index: 100;}
+.oneblink-embed--nsw .ob-autocomplete .dropdown.is-active .dropdown-menu {display: block;}
+.oneblink-embed--nsw .ob-autocomplete .ob-autocomplete__dropdown-content.dropdown-content {max-height: 18rem;
+  overflow-y: auto;
+  border: 1px solid var(--nsw-grey-03);
+  border-radius: var(--nsw-radius);
+  background-color: var(--nsw-white);
+  box-shadow: none;
+  padding: 0.25rem 0;}
+.oneblink-embed--nsw .ob-autocomplete .ob-autocomplete__dropdown-content .dropdown-item {display: block;
+  padding: 0.75rem 1rem;
+  background-color: transparent;
+  color: var(--nsw-text-dark);
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: normal;}
+.oneblink-embed--nsw .ob-autocomplete .ob-autocomplete__dropdown-content .dropdown-item:hover {background-color: var(--nsw-hover);
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .ob-autocomplete .ob-autocomplete__dropdown-content .dropdown-item.is-active {background-color: var(--nsw-brand-dark);
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .ob-autocomplete .ob-autocomplete__dropdown-content .dropdown-item:only-child {font-style: italic;}
+/* =========================================================
+   Select
+   ========================================================= */
+.oneblink-embed--nsw .ob-select .select {display: block;
+  width: 100%;
+  position: relative;}
+.oneblink-embed--nsw .ob-select .select.is-fullwidth {width: 100%;}
+.oneblink-embed--nsw .ob-select .select::after {display: none !important;}
+.oneblink-embed--nsw .ob-select .select .ob-select__single, .oneblink-embed--nsw .ob-select select.ob-select__single, .oneblink-embed--nsw .ob-select .select select {appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  min-height: var(--nsw-input-height);
+  padding: 0.6875rem 3rem 0.6875rem 1rem;
+  border: 1px solid var(--nsw-grey-01);
+  border-radius: var(--nsw-radius);
+  background:
+    url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%23002664' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    no-repeat right 1rem center / 1rem 1rem,
+    var(--nsw-white) !important;
+  color: var(--nsw-text-dark);
+  box-shadow: none;}
+.oneblink-embed--nsw .ob-select .select .ob-select__single::-ms-expand, .oneblink-embed--nsw .ob-select select.ob-select__single::-ms-expand, .oneblink-embed--nsw .ob-select .select select::-ms-expand {display: none;}
+.oneblink-embed--nsw .ob-select .select .ob-select__single:hover, .oneblink-embed--nsw .ob-select select.ob-select__single:hover, .oneblink-embed--nsw .ob-select .select select:hover {border-color: var(--nsw-black);
+  background:
+    url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%23002664' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    no-repeat right 1rem center / 1rem 1rem,
+    linear-gradient(var(--nsw-hover), var(--nsw-hover)),
+    var(--nsw-white) !important;}
+.oneblink-embed--nsw .ob-select .select .ob-select__single:focus, .oneblink-embed--nsw .ob-select select.ob-select__single:focus, .oneblink-embed--nsw .ob-select .select select:focus {border-color: var(--nsw-black);
+  outline: 3px solid var(--nsw-focus);
+  outline-offset: 0;
+  background:
+    url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' stroke='%23002664' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    no-repeat right 1rem center / 1rem 1rem,
+    var(--nsw-white) !important;}
+.oneblink-embed--nsw .ob-select .select .ob-select__single option, .oneblink-embed--nsw .ob-select select.ob-select__single option, .oneblink-embed--nsw .ob-select .select select option {background-color: var(--nsw-white);
+  color: var(--nsw-text-dark);}
+/* =========================================================
+   Checkbox
+   ========================================================= */
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox-container .control {margin-top: 0.75rem;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox-container .control:first-child {margin-top: 0;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input-label {display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  color: var(--nsw-text-dark);
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  cursor: pointer;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input {position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  min-width: 2rem;
+  min-height: 2rem;
+  margin: 0;
+  padding: 0;
+  color: transparent;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input::before {content: "";
+  position: absolute;
+  inset: 0.125rem;
+  border: 1px solid var(--nsw-grey-01);
+  border-radius: 0.1875rem;
+  background-color: var(--nsw-white);
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input::after {content: "";
+  position: absolute;
+  left: 0.75rem;
+  top: 0.375rem;
+  width: 0.375rem;
+  height: 0.8125rem;
+  border-right: 2px solid var(--nsw-white);
+  border-bottom: 2px solid var(--nsw-white);
+  transform: rotate(45deg);
+  opacity: 0;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input.Mui-checked::before, .oneblink-embed--nsw .ob-checkbox .ob-checkbox__input.ob-checkbox__input-checked::before {background-color: var(--nsw-brand-dark);
+  border-color: var(--nsw-grey-01);}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input.Mui-checked::after, .oneblink-embed--nsw .ob-checkbox .ob-checkbox__input.ob-checkbox__input-checked::after {opacity: 1;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input:hover::before {border-color: var(--nsw-black);}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input:focus-within::before {outline: 3px solid var(--nsw-focus);
+  outline-offset: 2px;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input .PrivateSwitchBase-input {position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;}
+.oneblink-embed--nsw .ob-checkbox .ob-checkbox__input .MuiSvgIcon-root, .oneblink-embed--nsw .ob-checkbox .ob-checkbox__input .MuiTouchRipple-root {display: none;}
+/* =========================================================
+   Radio buttons
+   ========================================================= */
+.oneblink-embed--nsw .ob-radio .ob-radio-container .control {margin-top: 0.75rem;}
+.oneblink-embed--nsw .ob-radio .ob-radio-container .control:first-child {margin-top: 0;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input-label {display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  color: var(--nsw-text-dark);
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  cursor: pointer;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input {position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  min-width: 2rem;
+  min-height: 2rem;
+  margin: 0;
+  padding: 0;
+  color: transparent;
+  background: transparent;
+  border: 0;
+  border-radius: 50%;
+  overflow: visible;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input::before {content: "";
+  position: absolute;
+  inset: 0.125rem;
+  border: 1px solid var(--nsw-grey-01);
+  border-radius: 50%;
+  background-color: var(--nsw-white);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input::after {content: "";
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: var(--nsw-brand-dark);
+  opacity: 0;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input.Mui-checked::after, .oneblink-embed--nsw .ob-radio .ob-radio__input.ob-radio__input-checked::after {opacity: 1;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input:hover::before {border-color: var(--nsw-black);}
+.oneblink-embed--nsw .ob-radio .ob-radio__input:focus-within::before {outline: 3px solid var(--nsw-focus);
+  outline-offset: 2px;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input .PrivateSwitchBase-input {position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;}
+.oneblink-embed--nsw .ob-radio .ob-radio__input .MuiSvgIcon-root, .oneblink-embed--nsw .ob-radio .ob-radio__input .MuiTouchRipple-root, .oneblink-embed--nsw .ob-radio .ob-radio__input > span:not(.MuiTouchRipple-root) {display: none;}
+/* =========================================================
+   Buttons - Back / Next / Cancel / Submit
+   ========================================================= */
+.oneblink-embed--nsw .steps-actions {display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;}
+.oneblink-embed--nsw .steps-action {display: flex;
+  align-items: center;}
+.oneblink-embed--nsw .buttons.ob-buttons.ob-buttons-submit {display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;}
+.oneblink-embed--nsw .ob-buttons-submit__spacer {flex: 1 1 auto;}
+.oneblink-embed--nsw .steps-action .button, .oneblink-embed--nsw .ob-buttons .ob-button, .oneblink-embed--nsw .cypress-pages-previous, .oneblink-embed--nsw .cypress-pages-next, .oneblink-embed--nsw .cypress-cancel-form, .oneblink-embed--nsw .cypress-submit-form {display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-height: 3rem;
+  padding: 0.6875rem 1.25rem;
+  border: 1px solid var(--nsw-brand-dark);
+  border-radius: var(--nsw-radius);
+  background-color: var(--nsw-brand-dark);
+  color: var(--nsw-white);
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;}
+.oneblink-embed--nsw .steps-action .button .icon, .oneblink-embed--nsw .ob-buttons .ob-button .icon, .oneblink-embed--nsw .cypress-pages-previous .icon, .oneblink-embed--nsw .cypress-pages-next .icon {display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;}
+.oneblink-embed--nsw .steps-action .button .material-icons, .oneblink-embed--nsw .ob-buttons .ob-button .material-icons, .oneblink-embed--nsw .cypress-pages-previous .material-icons, .oneblink-embed--nsw .cypress-pages-next .material-icons {font-size: 1.5rem;
+  line-height: 1;
+  color: currentColor;}
+.oneblink-embed--nsw .steps-action .button:hover, .oneblink-embed--nsw .ob-buttons .ob-button:hover, .oneblink-embed--nsw .cypress-pages-previous:hover, .oneblink-embed--nsw .cypress-pages-next:hover, .oneblink-embed--nsw .cypress-cancel-form:hover, .oneblink-embed--nsw .cypress-submit-form:hover {background-color: #001f52;
+  border-color: #001f52;
+  color: var(--nsw-white);}
+.oneblink-embed--nsw .steps-action .button:active, .oneblink-embed--nsw .ob-buttons .ob-button:active, .oneblink-embed--nsw .cypress-pages-previous:active, .oneblink-embed--nsw .cypress-pages-next:active, .oneblink-embed--nsw .cypress-cancel-form:active, .oneblink-embed--nsw .cypress-submit-form:active {background-color: #00163c;
+  border-color: #00163c;
+  color: var(--nsw-white);}
+.oneblink-embed--nsw .steps-action .button:focus, .oneblink-embed--nsw .ob-buttons .ob-button:focus, .oneblink-embed--nsw .cypress-pages-previous:focus, .oneblink-embed--nsw .cypress-pages-next:focus, .oneblink-embed--nsw .cypress-cancel-form:focus, .oneblink-embed--nsw .cypress-submit-form:focus {outline: 3px solid var(--nsw-focus);
+  outline-offset: 2px;}
+.oneblink-embed--nsw .cypress-pages-previous[disabled], .oneblink-embed--nsw .cypress-pages-next[disabled], .oneblink-embed--nsw .steps-action .button[disabled] {background-color: var(--nsw-grey-04);
+  border-color: var(--nsw-grey-03);
+  color: var(--nsw-grey-02);
+  cursor: not-allowed;
+  opacity: 1;}
+.oneblink-embed--nsw .cypress-pages-previous[disabled] .material-icons, .oneblink-embed--nsw .cypress-pages-next[disabled] .material-icons, .oneblink-embed--nsw .steps-action .button[disabled] .material-icons {color: currentColor;}
+.oneblink-embed--nsw .cypress-pages-previous[disabled]:hover, .oneblink-embed--nsw .cypress-pages-next[disabled]:hover, .oneblink-embed--nsw .steps-action .button[disabled]:hover, .oneblink-embed--nsw .cypress-pages-previous[disabled]:active, .oneblink-embed--nsw .cypress-pages-next[disabled]:active, .oneblink-embed--nsw .steps-action .button[disabled]:active {background-color: var(--nsw-grey-04);
+  border-color: var(--nsw-grey-03);
+  color: var(--nsw-grey-02);}
+.oneblink-embed--nsw .ob-button-submit-cancel, .oneblink-embed--nsw .cypress-cancel-form, .oneblink-embed--nsw .ob-button-submit, .oneblink-embed--nsw .cypress-submit-form-button, .oneblink-embed--nsw .cypress-submit-form {background-color: var(--nsw-brand-dark) !important;
+  border-color: var(--nsw-brand-dark) !important;
+  color: var(--nsw-white) !important;
+  opacity: 1 !important;}
+.oneblink-embed--nsw .ob-button-submit-cancel:hover, .oneblink-embed--nsw .cypress-cancel-form:hover, .oneblink-embed--nsw .ob-button-submit:hover, .oneblink-embed--nsw .cypress-submit-form-button:hover, .oneblink-embed--nsw .cypress-submit-form:hover {background-color: #001f52 !important;
+  border-color: #001f52 !important;
+  color: var(--nsw-white) !important;}
+.oneblink-embed--nsw .ob-button-submit-cancel:active, .oneblink-embed--nsw .cypress-cancel-form:active, .oneblink-embed--nsw .ob-button-submit:active, .oneblink-embed--nsw .cypress-submit-form-button:active, .oneblink-embed--nsw .cypress-submit-form:active {background-color: #00163c !important;
+  border-color: #00163c !important;
+  color: var(--nsw-white) !important;}
+.oneblink-embed--nsw .ob-button-submit-cancel:focus, .oneblink-embed--nsw .cypress-cancel-form:focus, .oneblink-embed--nsw .ob-button-submit:focus, .oneblink-embed--nsw .cypress-submit-form-button:focus, .oneblink-embed--nsw .cypress-submit-form:focus {outline: 3px solid var(--nsw-focus) !important;
+  outline-offset: 2px;}
+.oneblink-embed--nsw .ob-button .ob-customisable-button-inner, .oneblink-embed--nsw .ob-button-submit .ob-customisable-button-inner, .oneblink-embed--nsw .ob-button-submit-cancel .ob-customisable-button-inner {display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;}
+/* =========================================================
+   NSW Customisable Buttons
+   Maps OneBlink rendered button groups to NSW button variants:
+   - .nsw-button--dark
+   - .nsw-button--dark-outline
+   - .nsw-button--dark-outline-solid
+   Scoped so this does not affect normal navigation / submit buttons
+   ========================================================= */
+.oneblink-embed--nsw .ob-element.nsw-button .ob-form-element-options {display: block;}
+.oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons, .oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons.ob-buttons-radio, .oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons.cypress-radio-button-group {display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-top: 0.5rem;}
+.oneblink-embed--nsw .ob-element.nsw-button .ob-button-radio-container {display: block;
+  margin: 0;
+  width: auto;
+  flex: 0 0 auto;}
+.oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button {display: inline-flex !important;
+  flex: 0 0 auto;
+  width: auto !important;
+  min-width: max-content;
+  max-width: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  height: auto !important;
+  margin: 0;
+  padding: 0.625rem 1.375rem;
+  border: 1px solid transparent;
+  border-radius: var(--nsw-radius);
+  background-image: none;
+  box-shadow: none;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-align: center;
+  transition:
+    background-color 0.15s ease,
+    background-image 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease,
+    outline-color 0.15s ease,
+    box-shadow 0.15s ease,
+    opacity 0.15s ease;}
+.oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input .ob-options__box, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button .ob-options__box, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button .ob-options__box {display: inline-flex;
+  flex: 0 0 auto;
+  width: auto !important;
+  min-width: 0;
+  max-width: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  white-space: nowrap;}
+.oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input:focus, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button:focus, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button:focus, .oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button:focus-visible {outline: 3px solid var(--nsw-focus);
+  outline-offset: 3px;}
+.oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input[disabled], .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button[disabled], .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button[disabled], .oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input.disabled, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button.disabled, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button.disabled {cursor: not-allowed;
+  opacity: 0.4;}
+/* State mapping used by OneBlink button controls:
+   - is-light   = unselected
+   - is-primary = selected */
+/* Variant: nsw-button--dark */
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button {border-color: transparent;
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-light {background-color: var(--nsw-disabled);
+  border-color: transparent;
+  color: var(--nsw-text-light);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-light:focus-visible {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.15));
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.Mui-selected {background-color: var(--nsw-brand-dark);
+  background-image: none;
+  border-color: transparent;
+  color: var(--nsw-text-light);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-button.ob-button__input.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-checkbox__button.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark .ob-radio__button.is-active:hover {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.075));
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+/* Variant: nsw-button--dark-outline */
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button {color: var(--nsw-brand-dark);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-light {background-color: transparent;
+  border-color: var(--nsw-brand-dark);
+  color: var(--nsw-brand-dark);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-light:focus-visible {background-color: var(--nsw-brand-dark);
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.Mui-selected {background-color: var(--nsw-brand-dark);
+  background-image: none;
+  border-color: transparent;
+  color: var(--nsw-text-light);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-button.ob-button__input.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-checkbox__button.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline .ob-radio__button.is-active:hover {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.075));
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+/* Variant: nsw-button--dark-outline-solid */
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button {color: var(--nsw-brand-dark);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-light, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-light {background-color: var(--nsw-white);
+  border-color: var(--nsw-brand-dark);
+  color: var(--nsw-brand-dark);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-light:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-light:focus, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-light:focus-visible, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-light:focus-visible {background-color: var(--nsw-brand-dark);
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-primary, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button[aria-pressed="true"], .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.ob-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.Mui-selected, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.Mui-selected {background-color: var(--nsw-brand-dark);
+  background-image: none;
+  border-color: transparent;
+  color: var(--nsw-text-light);
+  opacity: 1;}
+.oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-primary:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-primary:active, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-button.ob-button__input.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-checkbox__button.is-active:hover, .oneblink-embed--nsw .ob-element.nsw-button.nsw-button--dark-outline-solid .ob-radio__button.is-active:hover {background-color: var(--nsw-brand-dark);
+  background-image: linear-gradient(rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.075));
+  border-color: transparent;
+  color: var(--nsw-text-light);}
+@media only screen and (max-width: 768px) {
+  .oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons, .oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons.ob-buttons-radio, .oneblink-embed--nsw .ob-element.nsw-button .buttons.ob-buttons.cypress-radio-button-group {flex-direction: column !important;
+    align-items: stretch;}
+  .oneblink-embed--nsw .ob-element.nsw-button .ob-button-radio-container {width: 100%;
+    flex: 0 0 100%;}
+  .oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button {display: flex !important;
+    width: 100% !important;
+    min-width: 100%;
+    max-width: 100%;
+    justify-content: center;}
+  .oneblink-embed--nsw .ob-element.nsw-button .ob-button.ob-button__input .ob-options__box, .oneblink-embed--nsw .ob-element.nsw-button .ob-checkbox__button .ob-options__box, .oneblink-embed--nsw .ob-element.nsw-button .ob-radio__button .ob-options__box {width: 100% !important;
+    justify-content: center;}
+}
+/* =========================================================
+   NSW In-page alert
+   ========================================================= */
+.oneblink-embed--nsw .nsw-in-page-alert {position: relative;
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: 0;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 0;
+  border-left-width: 4px;
+  border-left-style: solid;
+  font-family: "Public Sans", Arial, sans-serif;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .nsw-in-page-alert:first-child {margin-top: 0;}
+@media (min-width: 48rem) {
+  .oneblink-embed--nsw .nsw-in-page-alert {margin-top: 1rem !important;
+    padding: 1.5rem 1.5rem 1.5rem 1rem;}
+}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--compact {padding: 0.5rem;
+  border-left: 0;
+  align-items: flex-start;}
+.oneblink-embed--nsw .nsw-in-page-alert::before {display: inline-block;
+  flex: 0 0 auto;
+  margin-top: -0.125rem;
+  margin-right: 1rem;
+  font-family: "Material Icons";
+  font-size: 1.875rem;
+  font-weight: normal;
+  line-height: 1;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "liga";}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--compact::before {margin-top: 0;
+  margin-right: 0.5rem;
+  font-size: 1.25rem;}
+.oneblink-embed--nsw .nsw-in-page-alert > div, .oneblink-embed--nsw .nsw-in-page-alert > div > div, .oneblink-embed--nsw .nsw-in-page-alert > div > div > div {display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;}
+.oneblink-embed--nsw .nsw-in-page-alert .nsw-in-page-alert__content, .oneblink-embed--nsw .nsw-in-page-alert .ob-information__content, .oneblink-embed--nsw .nsw-in-page-alert .ob-quill-content, .oneblink-embed--nsw .nsw-in-page-alert .content {flex: 1 1 auto;
+  min-width: 0;
+  color: var(--nsw-text-dark);
+  text-wrap: pretty;}
+.oneblink-embed--nsw .nsw-in-page-alert p {color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .nsw-in-page-alert p + p {margin-top: 0.5rem;}
+.oneblink-embed--nsw .nsw-in-page-alert .nsw-h5 {margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--nsw-text-dark);}
+.oneblink-embed--nsw .nsw-in-page-alert .nsw-h5 + p {margin-top: 0.25rem;}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--compact p {font-size: 0.875rem;
+  line-height: 1.5;
+  margin-top: 0;}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--compact strong {font-weight: 700;}
+.oneblink-embed--nsw .nsw-in-page-alert a {color: var(--nsw-link);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;}
+.oneblink-embed--nsw .nsw-in-page-alert a:visited {color: var(--nsw-visited);}
+.oneblink-embed--nsw .nsw-in-page-alert a:hover {background-color: var(--nsw-hover);
+  outline: 2px solid var(--nsw-hover);}
+.oneblink-embed--nsw .nsw-in-page-alert a:focus {outline: 3px solid var(--nsw-focus);
+  outline-offset: 3px;}
+.oneblink-embed--nsw .nsw-in-page-alert a:active {background-color: var(--nsw-active);
+  outline-color: var(--nsw-active);}
+.oneblink-embed--nsw .nsw-in-page-alert .content > *:first-child, .oneblink-embed--nsw .nsw-in-page-alert .ob-quill-content > *:first-child, .oneblink-embed--nsw .nsw-in-page-alert .ob-information__content > *:first-child {margin-top: 0;}
+.oneblink-embed--nsw .nsw-in-page-alert .content > *:last-child, .oneblink-embed--nsw .nsw-in-page-alert .ob-quill-content > *:last-child, .oneblink-embed--nsw .nsw-in-page-alert .ob-information__content > *:last-child {margin-bottom: 0;}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--info {border-left-color: var(--nsw-status-info);
+  background-color: var(--nsw-status-info-bg);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--info::before {content: "info";
+  color: var(--nsw-status-info);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--success {border-left-color: var(--nsw-status-success);
+  background-color: var(--nsw-status-success-bg);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--success::before {content: "check_circle";
+  color: var(--nsw-status-success);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--warning {border-left-color: var(--nsw-status-warning);
+  background-color: var(--nsw-status-warning-bg);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--warning::before {content: "error";
+  color: var(--nsw-status-warning);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--error {border-left-color: var(--nsw-status-error);
+  background-color: var(--nsw-status-error-bg);}
+.oneblink-embed--nsw .nsw-in-page-alert.nsw-in-page-alert--error::before {content: "cancel";
+  color: var(--nsw-status-error);}
+/* =========================================================
+   OneBlink Specific Styling
+   ========================================================= */
+.oneblink-embed--nsw .ob-form-container {background-color: transparent !important;}
+/* =========================================================
+   NSW Sections / Accordions - restored dark blue boxed style
+   Added as a scoped override to avoid button regressions
+   ========================================================= */
+.oneblink-embed--nsw .ob-section {margin-top: 1rem;
+  border: 1px solid var(--nsw-grey-03);
+  border-radius: var(--nsw-radius);
+  overflow: hidden;
+  background: var(--nsw-white);
+  box-shadow: var(--nsw-shadow-none);}
+.oneblink-embed--nsw .ob-section:first-child {margin-top: 0;}
+.oneblink-embed--nsw .ob-section__header, .oneblink-embed--nsw .ob-section__header-filled {display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  background-color: var(--nsw-brand-dark) !important;
+  color: var(--nsw-text-light) !important;
+  border: 0 !important;
+  border-radius: 0;
+  cursor: pointer;}
+.oneblink-embed--nsw .ob-section__header:hover, .oneblink-embed--nsw .ob-section__header-filled:hover {background-color: #001f52 !important;}
+.oneblink-embed--nsw .ob-section__header:focus, .oneblink-embed--nsw .ob-section__header-filled:focus, .oneblink-embed--nsw .ob-section__header:focus-visible, .oneblink-embed--nsw .ob-section__header-filled:focus-visible {outline: none !important;
+  box-shadow: none !important;
+  position: relative;
+  z-index: 2;}
+.oneblink-embed--nsw .ob-section__header-text, .oneblink-embed--nsw .ob-section__header-text:not(:last-child), .oneblink-embed--nsw .ob-section__header .ob-section__header-text, .oneblink-embed--nsw .ob-section__header-filled .ob-section__header-text {flex: 1 1 auto;
+  margin: 0;
+  color: var(--nsw-text-light) !important;
+  font-family: "Public Sans", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.33;
+  font-weight: 700;}
+.oneblink-embed--nsw .ob-section__header-text p, .oneblink-embed--nsw .ob-section__header-text .ob-label, .oneblink-embed--nsw .ob-section__header-text .ob-heading__text, .oneblink-embed--nsw .ob-section__header-text .ob-hint-text, .oneblink-embed--nsw .ob-section__hint-text-container, .oneblink-embed--nsw .ob-section__hint-text-container p {color: inherit !important;}
+.oneblink-embed--nsw .ob-section__header-icon-container {flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--nsw-text-light) !important;}
+.oneblink-embed--nsw .ob-section__header-icon, .oneblink-embed--nsw .ob-section__header-icon .material-icons, .oneblink-embed--nsw .ob-section__header-icon-container .material-icons, .oneblink-embed--nsw .ob-section__header-icon-container svg, .oneblink-embed--nsw .section-invalid-icon, .oneblink-embed--nsw .section-invalid-icon .material-icons, .oneblink-embed--nsw .section-invalid-icon svg {color: var(--nsw-text-light) !important;
+  fill: currentColor;}
+.oneblink-embed--nsw .ob-section__header-icon {transition: transform 0.3s ease-in-out;}
+.oneblink-embed--nsw .ob-section__header-icon.is-rotated {transform: rotate(180deg);}
+.oneblink-embed--nsw .ob-section__collapsible-content-container {padding: 1.25rem;
+  background-color: var(--nsw-white) !important;
+  border-top: 1px solid var(--nsw-grey-03) !important;
+  border-radius: 0;
+  box-shadow: var(--nsw-shadow-none);
+  position: relative;}
+.oneblink-embed--nsw .ob-section .MuiCollapse-wrapperInner {padding: 1.5rem !important;}
+.oneblink-embed--nsw .ob-section__collapsible-content-container > *:first-child {margin-top: 0;}
+.oneblink-embed--nsw .ob-section__collapsible-content-container > *:last-child {margin-bottom: 0;}
+.oneblink-embed--nsw .ob-section__divider {margin: 0;}
+.oneblink-embed--nsw .ob-section__bottom-collapse-button {background-color: var(--nsw-white);
+  color: var(--nsw-brand-dark);}
+.oneblink-embed--nsw .ob-section__bottom-collapse-button:focus, .oneblink-embed--nsw .ob-section__bottom-collapse-button:focus-visible {outline: none !important;
+  box-shadow: none !important;}
+@media (min-width: 48rem) {
+  .oneblink-embed--nsw .ob-section__header, .oneblink-embed--nsw .ob-section__header-filled {padding: 1.25rem 1.5rem;}
+  .oneblink-embed--nsw .ob-section__header-text, .oneblink-embed--nsw .ob-section__header-text:not(:last-child), .oneblink-embed--nsw .ob-section__header .ob-section__header-text, .oneblink-embed--nsw .ob-section__header-filled .ob-section__header-text {font-size: 1.25rem;
+    line-height: 1.4;}
+}
+
+.oneblink-apps-react-styles .ob-element:not(:last-child) {
+margin-bottom: 0.5rem !important;
+}
+
+.oneblink-apps-react-styles .label:not(:last-child) {
+margin-bottom: 0rem !important;
+}
+
+.oneblink-apps-react-styles .ob-element {
+margin-bottom: 0.5rem !important;
+}
+
+.oneblink-apps-react-styles .ob-element:last-child {
+  margin-top: 1.5rem !important;
+}

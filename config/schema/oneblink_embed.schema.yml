@@ -1,0 +1,49 @@
+block.settings.oneblink_form_block:
+  type: block_settings
+  label: 'OneBlink form block settings'
+  mapping:
+    form_id:
+      type: integer
+      label: 'Form ID'
+    forms_app_id:
+      type: integer
+      label: 'Forms App ID'
+    style_variant:
+      type: string
+      label: 'Styling variant'
+    submission_redirect_url:
+      type: string
+      label: 'Submission redirect URL'
+    cancel_redirect_url:
+      type: string
+      label: 'Cancel redirect URL'
+    payment_receipt_url:
+      type: string
+      label: 'Payment receipt URL'
+    payment_form_url:
+      type: string
+      label: 'Payment form URL'
+    calendar_booking_form_url:
+      type: string
+      label: 'Calendar booking form URL'
+    calendar_booking_reschedule_form_url:
+      type: string
+      label: 'Calendar booking reschedule form URL'
+    calendar_booking_cancel_form_url:
+      type: string
+      label: 'Calendar booking cancel form URL'
+    external_id:
+      type: string
+      label: 'External ID'
+    pre_fill_data:
+      type: text
+      label: 'Pre-fill data'
+    token:
+      type: text
+      label: 'Private form token'
+    scrollable_container_id:
+      type: string
+      label: 'Scrollable container ID'
+    wrapper_id:
+      type: string
+      label: 'Wrapper ID'
